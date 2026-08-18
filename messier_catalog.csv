@@ -1,0 +1,111 @@
+id,ngc,constellation,object_type,ra_hours,dec_deg,magnitude,common_name
+M1,1952,Taurus,Planetary nebula,5.575,22.0167,8.2,SNR (1054) - Crab Nebula
+M2,7089,Aquarius,Globular cluster,21.5583,0.8167,6.5,II
+M3,5272,Canes Venatici,Globular cluster,13.7033,28.3833,6.4,VI - superb object
+M4,6121,Scorpius,Globular cluster,16.3933,-26.5333,5.9,IX
+M5,5904,Serpens,Globular cluster,15.31,2.0833,5.8,V - superb cluster
+M6,6405,Scorpius,Open cluster,17.6683,-32.2167,4.2,n: 80 - Butterfly Cluster
+M7,6475,Scorpius,Open cluster,17.8983,-34.8167,3.3,nmbr:80-fine naked-eye OC
+M8,6523,Sagittarius,Diffuse nebula,18.0633,-24.3833,6.8,spec: O7e - Lagoon Nebula
+M9,6333,Ophiuchus,Globular cluster,17.32,-18.5167,7.9,VIII
+M10,6254,Ophiuchus,Globular cluster,16.9517,-4.1,6.6,VII
+M11,6705,Scutum,Open cluster,18.8517,-6.2667,5.8,n:200 - Wild Duck Cluster
+M12,6218,Ophiuchus,Globular cluster,16.7867,-1.95,6.6,IX
+M13,6205,Hercules,Globular cluster,16.695,36.4667,5.9,V - Hercules Cluster
+M14,6402,Ophiuchus,Globular cluster,17.6267,-3.25,7.6,
+M15,7078,Pegasus,Globular cluster,21.5,12.1667,6.4,IV - fine object
+M16,6611,Serpens,Diffuse nebula,18.3133,-13.7833,6.4,neb & clust- Eagle Nebula
+M17,6618,Sagittarius,Diffuse nebula,18.3467,-16.1833,7.5,Swan or Omega Nebula
+M18,6613,Sagittarius,Open cluster,18.3317,-17.1333,6.9,number: 20
+M19,6273,Ophiuchus,Globular cluster,17.0433,-26.2667,7.2,VIII
+M20,6514,Sagittarius,Diffuse nebula,18.0433,-23.0333,9.0,spec: O7 - Trifid Nebula
+M21,6531,Sagittarius,Open cluster,18.0767,-22.5,5.9,number: 70 - M20 in field
+M22,6656,Sagittarius,Globular cluster,18.6067,-23.9,5.1,VII - one of finest GCs
+M23,6494,Sagittarius,Open cluster,17.9467,-19.0167,5.5,number: 150
+M24,6603,Sagittarius,Open cluster,18.2817,-18.4833,4.6,number: 50 - star cloud
+M25,IC4725,Sagittarius,Open cluster,18.5267,-19.25,4.6,number: 30 - open cloud
+M26,6694,Scutum,Open cluster,18.7533,-9.4,8.0,number: 30
+M27,6853,Vulpecula,Planetary nebula,19.9933,22.7167,7.6,Dumbbell Nebula
+M28,6626,Sagittarius,Globular cluster,18.4083,-24.8667,6.9,IV
+M29,6913,Cygnus,Open cluster,20.3983,38.5333,6.6,number: 50
+M30,7099,Capricornus,Globular cluster,21.6733,-23.1833,7.5,V
+M31,224,Andromeda,Spiral galaxy,0.7117,41.2667,4.8,Sb - Andromeda Galaxy
+M32,221,Andromeda,Elliptical galaxy,0.7117,40.8667,8.7,E0 - companion of M31
+M33,598,Triangulum,Spiral galaxy,1.565,30.65,6.3,Sc - Pinwheel Galaxy
+M34,1039,Perseus,Open cluster,2.7,42.7833,5.5,number: 60
+M35,2168,Gemini,Open cluster,6.1483,24.3333,5.3,number: 200
+M36,1960,Auriga,Open cluster,5.6017,34.1333,6.0,number: 60
+M37,2099,Auriga,Open cluster,5.8733,32.55,5.6,number: 150
+M38,1912,Auriga,Open cluster,5.4783,35.8333,6.4,number: 100
+M39,7092,Cygnus,Open cluster,21.5367,48.4333,4.6,number: 30
+M40,WNC 4,Ursa Major,Double star,12.3733,58.0833,9.1,"Winnnecke 4 - sep. 50"""
+M41,2287,Canis Major,Open cluster,6.7833,-20.7333,4.6,number: 80
+M42,1976,Orion,Diffuse nebula,5.59,-5.45,2.9,Great Orion Nebula
+M43,1982,Orion,Diffuse nebula,5.5933,-5.2667,6.9,detached portion of M42
+M44,2632,Cancer,Open cluster,8.6683,19.9833,3.1,Praesepe - Beehive Clustr
+M45,,Taurus,Open cluster,3.7833,24.1167,1.2,nmber: 130 - The Pleiades
+M46,2437,Puppis,Open cluster,7.6967,-14.8167,6.1,n:100 - NGC 2438 in field
+M47,2422,Puppis,Open cluster,7.61,-14.5,4.5,number: 30
+M48,2548,Hydra,Open cluster,8.23,-5.8,5.8,number: 80
+M49,4472,Virgo,Elliptical galaxy,12.4967,8.0,8.4,E4
+M50,2323,Monoceros,Open cluster,7.0533,-8.3333,5.9,number: 80
+M51,5194,Canes Venatici,Spiral galaxy,13.4983,47.2,8.4,Sc - Whirlpool Galaxy
+M52,7654,Cassiopeia,Open cluster,23.4033,61.5833,6.9,number: 100
+M53,5024,Coma Berenices,Globular cluster,13.215,18.1667,7.7,V
+M54,6715,Sagittarius,Globular cluster,18.9183,-30.4833,7.7,III
+M55,6809,Sagittarius,Globular cluster,19.6667,-30.9667,7.0,XI
+M56,6779,Lyra,Globular cluster,19.2767,30.1833,8.3,X
+M57,6720,Lyra,Planetary nebula,18.8933,33.0333,9.3,cnt str:15 - Ring Nebula
+M58,4579,Virgo,Spiral galaxy,12.6283,11.8167,9.8,Sb - fine compact spiral
+M59,4621,Virgo,Elliptical galaxy,12.7,11.65,9.8,E3
+M60,4649,Virgo,Elliptical galaxy,12.7283,11.55,8.8,E1 - NGC 4647 in field
+M61,4303,Virgo,Spiral galaxy,12.365,4.4667,9.7,Sc - large face-on spiral
+M62,6266,Ophiuchus,Globular cluster,17.02,-30.1167,6.6,IV - Burnham's under Sco
+M63,5055,Canes Venatici,Spiral galaxy,13.2633,42.0333,8.6,Sb - Sunflower Nebula
+M64,4826,Coma Berenices,Spiral galaxy,12.945,21.6833,8.5,Sb - Black-Eye Galaxy
+M65,3623,Leo,Spiral galaxy,11.315,13.0833,9.3,"Sb -M66, NGC3628 in field"
+M66,3627,Leo,Spiral galaxy,11.3367,12.9833,9.0,"Sb -M65, NGC3628 in field"
+M67,2682,Cancer,Open cluster,8.84,11.8167,6.9,nmbr:200 - interesting OC
+M68,4590,Hydra,Globular cluster,12.6583,-26.75,8.2,X
+M69,6637,Sagittarius,Globular cluster,18.5233,-32.35,7.7,V
+M70,6681,Sagittarius,Globular cluster,18.72,-32.3,8.1,V
+M71,6838,Sagitta,Globular cluster,19.8967,18.7833,8.3,class not certain
+M72,6981,Aquarius,Globular cluster,20.8917,-12.5333,9.4,IX
+M73,6994,Aquarius,Open cluster,20.9817,-12.6333,9.0,asterism of 4 stars
+M74,628,Pisces,Spiral galaxy,1.6117,15.7833,9.2,Sc - fine face-on spiral
+M75,6864,Sagittarius,Globular cluster,20.1017,-21.9167,8.6,I - near Cap border
+M76,650,Perseus,Planetary nebula,1.7067,51.5667,12.2,cnt str:17-Little Dumbell
+M77,1068,Cetus,Spiral galaxy,2.7117,0.0167,8.9,Sbp - Seyfert glx.(3C 71)
+M78,2068,Orion,Diffuse nebula,5.7783,0.05,10.5,spec: B8 - comet shaped
+M79,1904,Lepus,Globular cluster,5.4083,-24.55,8.4,V
+M80,6093,Scorpius,Globular cluster,16.2833,-22.9833,7.2,II -incl Nova T Sco(1860)
+M81,3031,Ursa Major,Spiral galaxy,9.9267,69.0667,6.9,Sb - fine spiral
+M82,3034,Ursa Major,Irregular galaxy,9.93,69.6833,8.4,Pec - fine pair with M81
+M83,5236,Hydra,Spiral galaxy,13.6167,-29.8667,8.2,Sc
+M84,4374,Virgo,Elliptical galaxy,12.4183,12.8833,9.3,E1 - center Virgo Cluster
+M85,4382,Coma Berenices,Elliptical galaxy,12.4233,18.1833,9.3,Ep
+M86,4406,Virgo,Elliptical galaxy,12.4367,12.95,9.2,E3 - center Virgo Cluster
+M87,4486,Virgo,Elliptical galaxy,12.5133,12.4,8.6,E1 - X-ray & radio source
+M88,4501,Coma Berenices,Spiral galaxy,12.5333,14.4167,9.5,Sb - multiple-arm spiral
+M89,4552,Virgo,Elliptical galaxy,12.595,12.55,9.8,"E0 - bright, round"
+M90,4569,Virgo,Spiral galaxy,12.6133,13.1667,9.5,Sb - well formed oval
+M91,4548,Coma Berenices,Spiral galaxy,12.59,14.5,10.2,SBb- barred spiral galaxy
+M92,6341,Hercules,Globular cluster,17.285,43.1333,6.5,IV
+M93,2447,Puppis,Open cluster,7.7433,-23.8667,6.2,number: 80
+M94,4736,Canes Venatici,Spiral galaxy,12.8483,41.1167,8.2,Sbp
+M95,3351,Leo,Spiral galaxy,10.7333,11.7,9.7,S(B)b - theta structure
+M96,3368,Leo,Spiral galaxy,10.78,11.8167,9.1,Sbp - pair with M95
+M97,3587,Ursa Major,Planetary nebula,11.2467,55.0167,12.0,cnt str m:14 - Owl Nebula
+M98,4192,Coma Berenices,Spiral galaxy,12.23,14.9,10.1,"Sb-knotty, bright spindle"
+M99,4254,Coma Berenices,Spiral galaxy,12.3133,14.4167,9.8,Sc
+M100,4321,Coma Berenices,Spiral galaxy,12.3817,15.8167,9.4,Sc - fine spiral
+M101,5457,Ursa Major,Spiral galaxy,14.0533,54.35,7.7,Sc-splendid large face-on
+M102,5457,Ursa Major,Spiral galaxy,14.0533,54.35,7.7,Sc - Duplicate of M101
+M103,581,Cassiopeia,Open cluster,1.5533,60.7,7.4,nmbr: 25 -arrowhead shape
+M104,4594,Virgo,Spiral galaxy,12.6667,-11.6167,8.3,Sb - Sombrero Galaxy
+M105,3379,Leo,Elliptical galaxy,10.7967,12.5833,9.2,"E1 -group with 3384, 3389"
+M106,4258,Canes Venatici,Spiral galaxy,12.3167,47.3,8.3,Sbp
+M107,6171,Ophiuchus,Globular cluster,16.5417,-13.05,8.1,X
+M108,3556,Ursa Major,Spiral galaxy,11.1917,55.6667,10.1,Sc - edge-on/M97 in field
+M109,3992,Ursa Major,Spiral galaxy,11.96,53.3833,9.8,SBb -barred spiral galaxy
+M110,205,Andromeda,Elliptical galaxy,0.6733,41.6833,9.4,E6 - companion of M31
