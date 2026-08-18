@@ -26,12 +26,3 @@ The project combines:
 
 The pipeline processes these inputs to determine when objects are observable and evaluate the conditions during those periods.
 
-## Tech Stack
-
-- Python
-- Pandas
-- NumPy
-- Skyfield
-- Open-Meteo API
-- Streamlit
-
